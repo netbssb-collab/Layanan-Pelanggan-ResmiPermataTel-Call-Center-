@@ -1,0 +1,6 @@
+{
+  "name": "Bantuan Transfer Pending Permata",
+  "description": "Pusat bantuan resmi dan solusi transfer pending Bank Permata, layanan PermataTel 1500111, pengaduan transaksi, dan verifikasi kontak aman.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
